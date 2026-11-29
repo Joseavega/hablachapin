@@ -1321,5 +1321,319 @@
     "mellizas"
    ]
   }
+ },
+ {
+  "palabra": "sho",
+  "origen": "Sho es una orden de silencio. Pero de dónde viene, ningún diccionario lo dice.",
+  "historia": "El Diccionario de americanismos la registra en Guatemala y El Salvador, como orden de guardar silencio. Y Wiktionary dice que aquí también sirve para el asombro, como decir ¡wow! Nuestra teoría: suena igualito al shhh de toda la vida. Pero eso nadie lo ha comprobado.",
+  "uso": "¡Sho, que no oigo la novela! ¡Sho, qué grande está ese chucho!",
+  "remate": "Es la palabra más corta para callar a alguien. Y aun así, nadie hace caso.",
+  "fuentes": "DAMER; Wiktionary",
+  "destacar": [
+   "silencio",
+   "asombro",
+   "wow",
+   "teoría",
+   "nadie"
+  ],
+  "ilus": {
+   "origen": [
+    "lupa",
+    "lupa"
+   ],
+   "historia": [
+    "libro",
+    "libro",
+    "lupa",
+    "lupa"
+   ],
+   "uso": [
+    "pizarra",
+    "chucho"
+   ],
+   "remate": [
+    "mellizas",
+    "mellizas"
+   ]
+  }
+ },
+ {
+  "palabra": "brocha",
+  "origen": "Brocha, la de pintar, tiene un origen incierto. Así lo dice la Real Academia.",
+  "historia": "La comparan con palabras parecidas del francés y del italiano. Pero en Guatemala, el brocha es otra cosa. El Diccionario de americanismos lo registra como el ayudante del chofer, el que anuncia la ruta y cobra el pasaje. ¿Y por qué brocha? Eso nadie lo ha comprobado.",
+  "uso": "¡Zona uno, zona uno, hay lugar atrás! Y el brocha ya está cobrando.",
+  "remate": "Así que el brocha no pinta nada. Pero sin él, nadie sabe para dónde va la camioneta.",
+  "fuentes": "DLE; DAMER",
+  "destacar": [
+   "incierto",
+   "francés",
+   "ayudante",
+   "ruta",
+   "pasaje",
+   "camioneta"
+  ],
+  "ilus": {
+   "origen": [
+    "tinte",
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "bandera",
+    "billetes",
+    "lupa",
+    "lupa"
+   ],
+   "uso": [
+    "moneda",
+    "billetes"
+   ],
+   "remate": [
+    "tinte",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "chivo",
+  "origen": "Del chivo, el animal, una página para estudiantes de español dice que viene de chib, una voz para llamar a las cabras. Pero no da pruebas.",
+  "historia": "Aquí, chivo también es el papelito para copiar en el examen. El Diccionario de americanismos lo registra entre estudiantes de Guatemala, Cuba, República Dominicana y Puerto Rico. ¿Cómo pasó del animal al papelito? Eso nadie lo ha comprobado.",
+  "uso": "Lo cacharon con el chivo escondido en la manga.",
+  "remate": "Lo único comprobado del chivo es esto: si te cachan, el que sale perdiendo sos vos.",
+  "fuentes": "DAMER; Fundéu BBVA; Buenospanish",
+  "destacar": [
+   "cabras",
+   "pruebas",
+   "papelito",
+   "examen",
+   "estudiantes",
+   "nadie"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "lupa"
+   ],
+   "historia": [
+    "pizarra",
+    "libro",
+    "lupa",
+    "lupa"
+   ],
+   "uso": [
+    "pizarra"
+   ],
+   "remate": [
+    "pizarra",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "mish",
+  "origen": "Mish es el gato. Y según el Diccionario de americanismos, viene de imitar la forma de llamar al gato.",
+  "historia": "Sí, de ese mish, mish, mish que le hacemos para que venga. Wiktionary agrega que viene del pipil mishtun, que significa gato. Y el pipil es una lengua indígena de Centroamérica, pariente del náhuatl.",
+  "uso": "Se usa en Guatemala y El Salvador. Y aquí, a la persona tímida o huraña también le dicen mish.",
+  "remate": "O sea que el gato se llama como lo llamamos. Lástima que, aunque le digás mish, nunca viene.",
+  "fuentes": "DAMER; Wiktionary",
+  "destacar": [
+   "gato",
+   "llamar",
+   "pipil",
+   "náhuatl",
+   "tímida",
+   "huraña"
+  ],
+  "ilus": {
+   "origen": [
+    "lupa",
+    "libro"
+   ],
+   "historia": [
+    "lupa",
+    "libro",
+    "bandera"
+   ],
+   "uso": [
+    "bandera",
+    "mellizas"
+   ],
+   "remate": [
+    "lupa",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "goma",
+  "origen": "Goma viene del latín gumma, que a su vez viene del griego kommi, que es goma o resina.",
+  "historia": "Es lo pegajoso que sale de algunos árboles. Pero el Diccionario de americanismos registra otra goma en Guatemala y casi toda Centroamérica: la resaca, el malestar por haber bebido de más. ¿Por qué goma? Eso nadie lo ha comprobado. Nuestra teoría: porque se te pega todo el día.",
+  "uso": "¿Qué te pasa? Nada, solo ando de goma.",
+  "remate": "Y como la goma de verdad, la del día siguiente tampoco se quita fácil.",
+  "fuentes": "DAMER; Definición.de",
+  "destacar": [
+   "latín",
+   "griego",
+   "resina",
+   "resaca",
+   "bebido",
+   "pega"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "arbol",
+    "copa",
+    "lupa",
+    "lupa",
+    "copa"
+   ],
+   "uso": [
+    "copa",
+    "copa"
+   ],
+   "remate": [
+    "copa"
+   ]
+  }
+ },
+ {
+  "palabra": "chirmol",
+  "origen": "Chirmol viene del náhuatl chilmolli, que significa salsa de chile.",
+  "historia": "Chilli es el chile, y molli es el guiso. Ya en mil quinientos setenta y uno, fray Alonso de Molina lo traducía como salsa o guisado de ají. Y la Real Academia registra otro chirmol, solo en Guatemala: la intriga, el enredo.",
+  "uso": "No hay carne asada sin chirmol. Y si hay chisme en la familia, ya se armó el chirmol.",
+  "remate": "Así que el chirmol es como la familia: tomate, cebolla, chile, y todo bien revuelto.",
+  "fuentes": "DLE; DAMER; Gran Diccionario Náhuatl en línea; Molina, 1571",
+  "destacar": [
+   "náhuatl",
+   "chile",
+   "guiso",
+   "Molina",
+   "intriga",
+   "enredo"
+  ],
+  "ilus": {
+   "origen": [
+    "mortero"
+   ],
+   "historia": [
+    "mortero",
+    "libro",
+    "libro"
+   ],
+   "uso": [
+    "mortero",
+    "mellizas"
+   ],
+   "remate": [
+    "mellizas"
+   ]
+  }
+ },
+ {
+  "palabra": "cuque",
+  "origen": "Cuque es el soldado. Y de dónde viene, nadie lo sabe con certeza.",
+  "historia": "El Diccionario de americanismos lo registra como soldado en Guatemala y El Salvador. Pero en Nicaragua y en el norte de Honduras, cuque es otra cosa: el cocinero, del inglés cook. ¿Será la misma palabra? Eso nadie lo ha comprobado.",
+  "uso": "Ahí vienen los cuques marchando. Mi primo se fue de cuque.",
+  "remate": "Cuque aquí o cuque allá, los dos madrugan. Uno para marchar, y el otro para cocinar.",
+  "fuentes": "DAMER",
+  "destacar": [
+   "soldado",
+   "certeza",
+   "cocinero",
+   "inglés",
+   "madrugan"
+  ],
+  "ilus": {
+   "origen": [
+    "bandera",
+    "lupa"
+   ],
+   "historia": [
+    "bandera",
+    "mortero",
+    "lupa",
+    "lupa"
+   ],
+   "uso": [
+    "bandera",
+    "bandera"
+   ],
+   "remate": [
+    "bandera",
+    "mortero"
+   ]
+  }
+ },
+ {
+  "palabra": "guacal",
+  "origen": "Guacal viene del náhuatl huacalli. Según el Diccionario de americanismos, eran unas angarillas, y la palabra junta huacqui, cosa seca, y calli, casa.",
+  "historia": "Aquí, el guacal es la vasija hecha con la mitad del fruto del árbol de guacal, o de una calabaza. Sirve para el agua, o para que no se enfríen las tortillas. Y en Guatemala, guacal también es la cabeza.",
+  "uso": "Pasame el guacal para el agua. Y ponete algo en el guacal, que hace frío.",
+  "remate": "Y si te dicen guacal de horchata, no es un cumplido. Según el diccionario, es alguien sin coraje.",
+  "fuentes": "DAMER",
+  "destacar": [
+   "náhuatl",
+   "seca",
+   "casa",
+   "calabaza",
+   "tortillas",
+   "cabeza"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "libro"
+   ],
+   "historia": [
+    "arbol",
+    "copa",
+    "lupa"
+   ],
+   "uso": [
+    "copa",
+    "chumpa"
+   ],
+   "remate": [
+    "copa",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "zompopo",
+  "origen": "Zompopo viene del maya: zonm, que es hormiga, y popo, que es grande. O sea, hormiga grande.",
+  "historia": "Así lo registran la Real Academia y el Diccionario de americanismos. Y ya en mil setecientos veintidós, fray Francisco Ximénez escribió que salían con las primeras lluvias de mayo, y que los recogían, los tostaban y se los comían.",
+  "uso": "Por eso, cuando empiezan las lluvias, todos andan buscando zompopos de mayo.",
+  "remate": "Y si algo está bien bueno, decimos que está de a zompopo. Aunque la verdad, el zompopo está mejor tostado.",
+  "fuentes": "DLE; DAMER; Prensa Libre",
+  "destacar": [
+   "maya",
+   "hormiga",
+   "grande",
+   "Ximénez",
+   "lluvias",
+   "tostado"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "lupa",
+    "lupa"
+   ],
+   "historia": [
+    "libro",
+    "libro"
+   ],
+   "uso": [
+    "arbol"
+   ],
+   "remate": [
+    "mortero",
+    "mortero"
+   ]
+  }
  }
 ]
