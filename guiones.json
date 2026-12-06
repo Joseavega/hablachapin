@@ -1636,5 +1636,312 @@
     "mortero"
    ]
   }
+ },
+ {
+  "palabra": "mecapal",
+  "origen": "Mecapal viene del náhuatl mecapalli. Junta mécatl, que es soga, y palli, que es cosa ancha o plana.",
+  "historia": "Es la faja que se pone en la frente para cargar en la espalda. Ya aparece en un diccionario de náhuatl de mil quinientos cincuenta y cinco, el de fray Alonso de Molina. Y todavía se usa en Guatemala, en México y en el resto de Centroamérica.",
+  "uso": "Con el mecapal se carga la leña, el maíz o lo que sea. Y al que carga así le dicen mecapalero.",
+  "remate": "Así que cuando te digan que pensés con la cabeza, acordate que el mecapalero lleva siglos cargando con ella.",
+  "fuentes": "Diccionario histórico RAE; DAMER",
+  "destacar": [
+   "náhuatl",
+   "soga",
+   "plana",
+   "frente",
+   "Molina",
+   "mecapalero"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "libro"
+   ],
+   "historia": [
+    "mortero",
+    "libro",
+    "bandera"
+   ],
+   "uso": [
+    "arbol",
+    "mortero"
+   ],
+   "remate": [
+    "lupa",
+    "mortero"
+   ]
+  }
+ },
+ {
+  "palabra": "zope",
+  "origen": "Zope es el zopilote. Y zopilote viene del náhuatl tzopilotl.",
+  "historia": "Según el Diccionario de americanismos, junta tzotl, que es suciedad, y pilotl, que es colgante. ¿Y zope, así cortito? Un estudio publicado por la Real Academia dice que probablemente viene de una lengua de Centroamérica. Hay varias teorías, y ninguna comprobada.",
+  "uso": "Mirá cuántos zopes andan dando vueltas. Algo se murió por ahí.",
+  "remate": "Pobre zope. Limpia la ciudad gratis, y su nombre significa suciedad colgante.",
+  "fuentes": "Diccionario histórico RAE; DAMER; Boletín de la RAE",
+  "destacar": [
+   "zopilote",
+   "náhuatl",
+   "suciedad",
+   "colgante",
+   "teorías",
+   "gratis"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "lupa",
+    "lupa"
+   ],
+   "uso": [
+    "arbol",
+    "lupa"
+   ],
+   "remate": [
+    "pato",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "güipil",
+  "origen": "Güipil viene del náhuatl huipilli, que era una blusa de mujer.",
+  "historia": "Fray Bernardino de Sahagún ya lo escribió hace más de cuatrocientos años. En mil ochocientos noventa y dos, el guatemalteco Antonio Batres Jáuregui lo anotó como palabra cakchiquel. Pero los diccionarios de la Real Academia dicen que viene del náhuatl.",
+  "uso": "Aquí el güipil es la blusa tejida de las mujeres mayas. Y cada pueblo tiene el suyo.",
+  "remate": "Batres dijo cakchiquel, y el diccionario dice náhuatl. Lo que nadie discute es que un güipil bien tejido no se paga con poquito pisto.",
+  "fuentes": "Diccionario histórico RAE; DLE",
+  "destacar": [
+   "náhuatl",
+   "blusa",
+   "Sahagún",
+   "cakchiquel",
+   "tejida",
+   "pisto"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "libro",
+    "lupa"
+   ],
+   "uso": [
+    "tinte",
+    "bandera"
+   ],
+   "remate": [
+    "lupa",
+    "billetes"
+   ]
+  }
+ },
+ {
+  "palabra": "zanate",
+  "origen": "Zanate viene del náhuatl tzanatl. Así lo registra la Real Academia.",
+  "historia": "Es el pájaro de plumaje negro que anda en todos los parques, y la hembra es café. En mil novecientos cuarenta y dos, el Diccionario de guatemaltequismos de Sandoval ya decía que la hembra es la zanata. Y que zanata también le decían a una vaca negra.",
+  "uso": "Al atardecer, los zanates se juntan en los árboles del parque, y no hay quien los calle.",
+  "remate": "El zanate no paga parqueo, no paga banca, y aun así es el dueño del parque.",
+  "fuentes": "Diccionario histórico RAE; DLE",
+  "destacar": [
+   "náhuatl",
+   "negro",
+   "zanata",
+   "vaca",
+   "parque"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "libro"
+   ],
+   "historia": [
+    "arbol",
+    "libro",
+    "lupa"
+   ],
+   "uso": [
+    "arbol"
+   ],
+   "remate": [
+    "moneda",
+    "arbol"
+   ]
+  }
+ },
+ {
+  "palabra": "barrilete",
+  "origen": "Según la Real Academia, barrilete es el diminutivo de barril. O sea, un barrilito.",
+  "historia": "¿Y qué tiene que ver un barril con algo que vuela? Eso nadie lo ha explicado. Lo que sí sabemos es que en Santiago y en Sumpango, Sacatepéquez, hacen barriletes gigantes de hasta veintidós metros. Los vuelan o los exhiben el uno de noviembre, para comunicarse con sus ancestros.",
+  "uso": "Para noviembre, todos los patojos andan volando barrilete.",
+  "remate": "Un barril que vuela. Solo en Guate tiene sentido.",
+  "fuentes": "DLE; Ministerio de Cultura y Deportes",
+  "destacar": [
+   "barril",
+   "barrilito",
+   "vuela",
+   "gigantes",
+   "ancestros"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "libro"
+   ],
+   "historia": [
+    "lupa",
+    "lupa",
+    "bandera",
+    "bandera"
+   ],
+   "uso": [
+    "avion"
+   ],
+   "remate": [
+    "avion",
+    "bandera"
+   ]
+  }
+ },
+ {
+  "palabra": "chipilín",
+  "origen": "Chipilín, la hierba de los tamalitos, probablemente viene del náhuatl. Así lo propone un estudio publicado por la Real Academia.",
+  "historia": "En el diccionario hay otro chipilín, que es niño pequeño, del náhuatl tzipitl. ¿Tendrá algo que ver con la hierba? Eso nadie lo ha comprobado. Lo que sí cuenta Prensa Libre es que en Mesoamérica se come desde hace más de siete mil años.",
+  "uso": "Tamalitos de chipilín, caldo de chipilín, arroz con chipilín. Aquí le ponemos chipilín a todo.",
+  "remate": "De dónde viene el nombre, nadie lo sabe bien. Pero un tamalito de chipilín con crema no necesita explicación.",
+  "fuentes": "DLE; Boletín de la RAE; Prensa Libre",
+  "destacar": [
+   "tamalitos",
+   "náhuatl",
+   "niño",
+   "comprobado",
+   "siete"
+  ],
+  "ilus": {
+   "origen": [
+    "arbol",
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "lupa",
+    "arbol"
+   ],
+   "uso": [
+    "mortero",
+    "mortero"
+   ],
+   "remate": [
+    "lupa",
+    "mortero"
+   ]
+  }
+ },
+ {
+  "palabra": "nance",
+  "origen": "Nance probablemente viene de una lengua indígena de Centroamérica. Pero eso nadie lo ha comprobado.",
+  "historia": "Un estudio publicado en el Boletín de la Real Academia lo dice con un quizá. Y menciona una teoría: que venga del náhuatl nantzin, que es madre. En México le dicen nanche, y en Nicaragua, nancite.",
+  "uso": "Aquí el nance se come solito, con sal, o en dulce.",
+  "remate": "Chiquito, amarillo, con un hueso enorme, y quizá con nombre de mamá. Hay que respetarlo.",
+  "fuentes": "Boletín de la RAE; Wikipedia",
+  "destacar": [
+   "indígena",
+   "comprobado",
+   "quizá",
+   "madre",
+   "nanche",
+   "mamá"
+  ],
+  "ilus": {
+   "origen": [
+    "arbol",
+    "lupa"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "bandera"
+   ],
+   "uso": [
+    "arbol"
+   ],
+   "remate": [
+    "arbol",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "comal",
+  "origen": "Comal viene del náhuatl comalli, el disco de barro donde se cocinan las tortillas.",
+  "historia": "Y la palabra es todavía más vieja. Según Wiktionary, viene de una lengua mucho más antigua, madre del náhuatl y de otras lenguas de México y Estados Unidos. Ahí ya se decía algo como komal, que era plancha para cocinar.",
+  "uso": "Poné el comal, que ya vamos a echar tortillas.",
+  "remate": "Las abuelas lo tienen claro. Si no salió del comal, no es tortilla.",
+  "fuentes": "Wiktionary",
+  "destacar": [
+   "náhuatl",
+   "barro",
+   "tortillas",
+   "antigua",
+   "plancha",
+   "abuelas"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "mortero"
+   ],
+   "historia": [
+    "libro",
+    "libro",
+    "lupa"
+   ],
+   "uso": [
+    "mortero"
+   ],
+   "remate": [
+    "mortero",
+    "mortero"
+   ]
+  }
+ },
+ {
+  "palabra": "tecolote",
+  "origen": "Tecolote viene del náhuatl tecolotl, que es búho.",
+  "historia": "Fray Bernardino de Sahagún escribió que el búho canta tecolo, tecolo. Por eso, el nombre parece imitar su canto. Y en mil quinientos setenta y uno, fray Alonso de Molina lo traducía como búho, o como piojo blanco.",
+  "uso": "Anoche se oía cantar un tecolote en el palo de aguacate.",
+  "remate": "O sea que el tecolote se pasa toda la noche diciendo su nombre. Como el que se presenta en todas las fiestas.",
+  "fuentes": "Diccionario náhuatl en línea; Boletín de la RAE",
+  "destacar": [
+   "náhuatl",
+   "búho",
+   "canto",
+   "piojo",
+   "nombre"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "libro"
+   ],
+   "uso": [
+    "arbol"
+   ],
+   "remate": [
+    "lupa",
+    "copa"
+   ]
+  }
  }
 ]
