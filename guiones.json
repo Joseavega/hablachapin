@@ -1324,22 +1324,23 @@
  },
  {
   "palabra": "sho",
-  "origen": "Sho es una orden de silencio. Pero de dónde viene, ningún diccionario lo dice.",
-  "historia": "El Diccionario de americanismos la registra en Guatemala y El Salvador, como orden de guardar silencio. Y Wiktionary dice que aquí también sirve para el asombro, como decir ¡wow! Nuestra teoría: suena igualito al shhh de toda la vida. Pero eso nadie lo ha comprobado.",
-  "uso": "¡Sho, que no oigo la novela! ¡Sho, qué grande está ese chucho!",
+  "origen": "De dónde viene sho, ningún diccionario lo dice. Pero la Real Academia nos deja una pista.",
+  "historia": "Para mandar a callar, el español ya tenía chito y chitón. Y según la Academia, chito es una voz onomatopéyica: imita el sonido que hacemos para pedir silencio. Sho suena a la misma familia. Pero eso nadie lo ha comprobado.",
+  "uso": "El Diccionario de americanismos lo registra en Guatemala y El Salvador. ¡Sho, que no oigo la novela!",
   "remate": "Es la palabra más corta para callar a alguien. Y aun así, nadie hace caso.",
-  "fuentes": "DAMER; Wiktionary",
+  "fuentes": "DLE; DAMER",
   "destacar": [
+   "pista",
+   "chito",
+   "chitón",
+   "onomatopéyica",
    "silencio",
-   "asombro",
-   "wow",
-   "teoría",
    "nadie"
   ],
   "ilus": {
    "origen": [
     "lupa",
-    "lupa"
+    "libro"
    ],
    "historia": [
     "libro",
@@ -1348,8 +1349,8 @@
     "lupa"
    ],
    "uso": [
-    "pizarra",
-    "chucho"
+    "bandera",
+    "pizarra"
    ],
    "remate": [
     "mellizas",
