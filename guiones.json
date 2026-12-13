@@ -1943,5 +1943,299 @@
     "copa"
    ]
   }
+ },
+ {
+  "palabra": "chapulín",
+  "origen": "Chapulín viene del náhuatl chapolin, que era langosta, el insecto que salta.",
+  "historia": "Según el Diccionario histórico de la Real Academia, la primera vez que se escribió en español fue en Guatemala. Fue como en mil seiscientos treinta y cinco, en unas crónicas de la Verapaz. Y en mil novecientos veinticinco ya aparece con otro sentido en Centroamérica: niño.",
+  "uso": "Ese chapulín no se está quieto ni un ratito.",
+  "remate": "O sea que si tu patojo no deja de brincar, no es culpa de él. Es culpa del nombre.",
+  "fuentes": "Diccionario histórico de la RAE; Wiktionary",
+  "destacar": [
+   "náhuatl",
+   "langosta",
+   "Guatemala",
+   "Verapaz",
+   "niño",
+   "brincar"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "bandera",
+    "libro"
+   ],
+   "uso": [
+    "lupa"
+   ],
+   "remate": [
+    "lupa",
+    "libro"
+   ]
+  }
+ },
+ {
+  "palabra": "chiltepe",
+  "origen": "Chiltepe viene del náhuatl chiltecpin. Se forma de chilli, que es chile, y tecpin, que es pulga.",
+  "historia": "El diccionario de fray Alonso de Molina, de mil quinientos setenta y uno, traduce tecpin como pulga. O sea que el chiltepe es, literalmente, un chile pulga. En México le dicen chiltepín.",
+  "uso": "Echale chiltepe al caldo, pero poquito.",
+  "remate": "Chiquito como una pulga y pica igual. El nombre no podía ser más honesto.",
+  "fuentes": "Wiktionary; Diccionario náhuatl en línea",
+  "destacar": [
+   "náhuatl",
+   "chile",
+   "pulga",
+   "Molina",
+   "chiltepín",
+   "pica"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "bandera"
+   ],
+   "uso": [
+    "mortero"
+   ],
+   "remate": [
+    "lupa",
+    "copa"
+   ]
+  }
+ },
+ {
+  "palabra": "tostón",
+  "origen": "Tostón viene del portugués tostão, que a su vez viene del español testón.",
+  "historia": "Y testón viene del italiano testone, unas monedas de plata que llevaban grabada la cabeza del gobernante. En Italia, testa es cabeza. Con los siglos, el nombre se fue pegando a monedas de distintos valores, hasta llegar a la de cincuenta centavos.",
+  "uso": "Prestame un tostón para el bus.",
+  "remate": "O sea que cuando pedís un tostón, estás pidiendo una cabeza. Y nadie te la quiere dar.",
+  "fuentes": "Diccionario de la lengua española; México Desconocido",
+  "destacar": [
+   "portugués",
+   "italiano",
+   "cabeza",
+   "plata",
+   "centavos"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "moneda",
+    "libro",
+    "moneda"
+   ],
+   "uso": [
+    "moneda"
+   ],
+   "remate": [
+    "moneda",
+    "cartera"
+   ]
+  }
+ },
+ {
+  "palabra": "aguacate",
+  "origen": "Aguacate viene del náhuatl ahuacatl.",
+  "historia": "El diccionario de fray Alonso de Molina, de mil quinientos setenta y uno, lo traduce como la fruta. Pero también como compañón, que era una forma antigua de decir testículo. Por eso hay quien dice que la fruta se llama así por su forma. Pero ningún otro texto en náhuatl lo confirma.",
+  "uso": "Comprá aguacates para la cena, que estén bien maduros.",
+  "remate": "La próxima vez que le pongás aguacate a tu tortilla, ya sabés. Mejor no le preguntés al náhuatl.",
+  "fuentes": "Diccionario histórico de la RAE; Word Origins",
+  "destacar": [
+   "náhuatl",
+   "Molina",
+   "testículo",
+   "forma",
+   "confirma"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "lupa",
+    "lupa"
+   ],
+   "uso": [
+    "arbol"
+   ],
+   "remate": [
+    "mortero",
+    "libro"
+   ]
+  }
+ },
+ {
+  "palabra": "elote",
+  "origen": "Elote viene del náhuatl elotl, la mazorca tierna de maíz.",
+  "historia": "Fray Alonso de Molina, en mil quinientos setenta y uno, lo definía como mazorca de maíz verde que ya tiene cuajados los granos. Y hay más. En los mil quinientos cuarenta, en la región de Cuernavaca, había un señor que se llamaba Elotl.",
+  "uso": "Vamos a comprar un elote loco al parque.",
+  "remate": "Imaginate que te llamés Elote. Seguro que en la escuela te molestaban todos.",
+  "fuentes": "Diccionario náhuatl en línea; Karttunen",
+  "destacar": [
+   "náhuatl",
+   "mazorca",
+   "maíz",
+   "granos",
+   "Elotl"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "pizarra"
+   ],
+   "uso": [
+    "arbol"
+   ],
+   "remate": [
+    "pizarra",
+    "lupa"
+   ]
+  }
+ },
+ {
+  "palabra": "tamal",
+  "origen": "Tamal viene del náhuatl tamalli.",
+  "historia": "Pero aquí la palabra no solo se come. Según el Diccionario de la Real Academia, en Guatemala y otros países, un tamal también es un lío, un embrollo o una intriga. Por eso, cuando algo huele raro, decimos que ahí hay tamal.",
+  "uso": "Ese negocio no me cuadra, ahí hay tamal.",
+  "remate": "Así que en Guate el tamal se come en Navidad, pero se arma todo el año.",
+  "fuentes": "Diccionario de la lengua española",
+  "destacar": [
+   "náhuatl",
+   "lío",
+   "embrollo",
+   "intriga",
+   "tamal"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "mortero",
+    "libro",
+    "lupa"
+   ],
+   "uso": [
+    "lupa"
+   ],
+   "remate": [
+    "mortero"
+   ]
+  }
+ },
+ {
+  "palabra": "chicle",
+  "origen": "Chicle probablemente viene del náhuatl tzictli, que es algo así como cosa pegajosa. Pero hay otra teoría: que venga de una palabra maya.",
+  "historia": "El chicle es la resina de un árbol de la selva, y los que la sacan se llaman chicleros. Guatemala le vendía chicle a la empresa Wrigley. Pero en mil novecientos cincuenta y dos, con la reforma agraria, Wrigley dejó de comprarlo.",
+  "uso": "No pegués el chicle debajo del pupitre.",
+  "remate": "Una palabra con dos posibles papás, y los dos dicen que es pegajosa. Por lo menos en eso están de acuerdo.",
+  "fuentes": "Wikipedia; Diccionario náhuatl en línea",
+  "destacar": [
+   "náhuatl",
+   "pegajosa",
+   "maya",
+   "chicleros",
+   "selva",
+   "Wrigley"
+  ],
+  "ilus": {
+   "origen": [
+    "libro",
+    "lupa"
+   ],
+   "historia": [
+    "arbol",
+    "bandera",
+    "billetes"
+   ],
+   "uso": [
+    "pizarra"
+   ],
+   "remate": [
+    "lupa",
+    "libro"
+   ]
+  }
+ },
+ {
+  "palabra": "petate",
+  "origen": "Petate viene del náhuatl petlatl, que es estera tejida.",
+  "historia": "Para los antiguos mexicas, el petate no era cualquier cosa. En los textos de fray Bernardino de Sahagún, el petate y la silla juntos eran el símbolo del poder del gobernante. Y en un testamento de mil quinientos setenta y siete, alguien dejó en herencia un petate.",
+  "uso": "Tendé el petate en el suelo, que ya vamos a dormir.",
+  "remate": "Antes el petate era trono de reyes. Ahora es donde se tira el primo que se quedó a dormir.",
+  "fuentes": "Diccionario náhuatl en línea; Karttunen; Molina",
+  "destacar": [
+   "náhuatl",
+   "estera",
+   "poder",
+   "gobernante",
+   "herencia",
+   "trono"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "copa",
+    "pizarra"
+   ],
+   "uso": [
+    "sandalia"
+   ],
+   "remate": [
+    "copa",
+    "sandalia"
+   ]
+  }
+ },
+ {
+  "palabra": "ayote",
+  "origen": "Ayote viene del náhuatl ayohtli, que es calabaza.",
+  "historia": "Ya aparece en el diccionario de fray Alonso de Molina, de mil quinientos setenta y uno. Y en náhuatl suena casi igual que ayotl, que es tortuga. Así que hay que pronunciar con cuidado, para no pedir tortuga en dulce.",
+  "uso": "En noviembre, la abuela hace ayote en dulce con panela.",
+  "remate": "Un ayote y una tortuga, separados por una letra. Por eso hay que poner atención en la clase.",
+  "fuentes": "Wiktionary; Diccionario náhuatl en línea",
+  "destacar": [
+   "náhuatl",
+   "calabaza",
+   "Molina",
+   "tortuga",
+   "dulce"
+  ],
+  "ilus": {
+   "origen": [
+    "libro"
+   ],
+   "historia": [
+    "libro",
+    "lupa",
+    "mortero"
+   ],
+   "uso": [
+    "mortero"
+   ],
+   "remate": [
+    "lupa",
+    "pizarra"
+   ]
+  }
  }
 ]
